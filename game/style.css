@@ -1,0 +1,33 @@
+/* Mira and the Moonlit Mail: the page is a dark frame; the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 30%, #1b2748 0%, #0a0f22 62%, #05070f 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  cursor: none;
+  touch-action: none;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 214, 150, 0.14);
+  border-radius: 6px;
+  background: #101a38;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
